@@ -1,0 +1,51 @@
+databaseChangeLog:
+  - changeSet:
+      id: Create Tickets Table
+      author: Omar Shiralizade
+      changes:
+        - createTable:
+            tableName: tickets
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: departure_country
+                  type: text
+                  constraints:
+                    nullable: false
+              - column:
+                  name: arrival_country
+                  type: text
+                  constraints:
+                    nullable: false
+              - column:
+                  name: price
+                  type: decimal(10,2)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: departure_date
+                  type: date
+                  constraints:
+                    nullable: false
+              - column:
+                  name: arrival_date
+                  type: date
+                  constraints:
+                    nullable: false
+              - column:
+                  name: refund_amount
+                  type: decimal(10,2)
+                  constraints:
+                    nullable: true
+              - column:
+                  name: status
+                  type: varchar(32 )
+                  defaultValue: ACTIVE
+                  constraints:
+                    nullable: false

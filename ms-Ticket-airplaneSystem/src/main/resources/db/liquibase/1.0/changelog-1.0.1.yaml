@@ -1,0 +1,25 @@
+databaseChangeLog:
+  - changeSet:
+      id: Create Seats Table
+      author: Omar Shiralizade
+      changes:
+        - createTable:
+            tableName: seats
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: seat
+                  type: text
+                  constraints:
+                    nullable: false
+              - column:
+                  name: count
+                  type: int
+                  constraints:
+                    nullable: false
